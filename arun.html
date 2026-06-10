@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Portal</title>
+
+<style>
+    body{
+        margin:0;
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background:#eef2f7;
+        font-family:Arial, sans-serif;
+    }
+
+    .card{
+        background:white;
+        padding:30px;
+        border-radius:12px;
+        box-shadow:0 4px 15px rgba(0,0,0,0.1);
+        text-align:center;
+        width:450px;
+    }
+
+    h2{
+        margin-bottom:20px;
+    }
+
+    .search-box{
+        width:100%;
+        padding:12px;
+        border:1px solid #ccc;
+        border-radius:6px;
+        font-size:16px;
+        margin-bottom:15px;
+    }
+
+    .btn{
+        padding:12px 24px;
+        border:none;
+        border-radius:6px;
+        background:#2563eb;
+        color:white;
+        cursor:pointer;
+        font-size:16px;
+    }
+
+    .btn:hover{
+        opacity:0.9;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Search</h2>
+
+    <form action="https://formsubmit.co/your-email@example.com" method="POST">
+
+        <!-- Disable CAPTCHA if desired -->
+        <input type="hidden" name="_captcha" value="false">
+
+        <!-- Email subject -->
+        <input type="hidden" name="_subject" value="New Search Query">
+
+        <input
+            class="search-box"
+            type="text"
+            name="query"
+            placeholder="Enter your search..."
+            required
+        >
+
+        <button class="btn" type="submit">
+            Search
+        </button>
+
+    </form>
+</div>
+
+</body>
+</html>
